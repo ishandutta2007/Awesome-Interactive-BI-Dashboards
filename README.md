@@ -71,49 +71,49 @@ The global Business Intelligence (BI) and data analytics market is estimated at 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Apache-2.0 enterprise-ready data exploration and visualization platform featuring 40+ interactive chart types, cross-filtering, SQL Lab, RBAC, and semantic metrics.
 
-- **[Apache ECharts (`apache/echarts`)](https://github.com/apache/echarts)** [![GitHub stars](https://img.shields.io/github/stars/apache/echarts?style=social&color=white)](https://github.com/apache/echarts/stargazers)  
+- **[Apache ECharts (`apache/echarts`)](https://github.com/apache/echarts)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/echarts?style=social&color=white)](https://github.com/apache/echarts/stargazers)  
   Apache-2.0 powerful open-source JavaScript visualization library delivering interactive dashboards, geo maps, Sankey diagrams, and WebGL rendering for millions of data points.
 
-- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   AGPL-3.0 popular open-source BI and embedded analytics platform enabling non-technical users to build interactive drill-through dashboards and SQL/visual queries in minutes.
 
-- **[Streamlit (`streamlit/streamlit`)](https://github.com/streamlit/streamlit)** [![GitHub stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
+- **[Streamlit (`streamlit/streamlit`)](https://github.com/streamlit/streamlit)** [![GitHub_Stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
   Apache-2.0 open-source Python framework turning data scripts into shareable, interactive web dashboards with sliders, filters, and Plotly/Altair/ECharts visuals.
 
-- **[Redash (`getredash/redash`)](https://github.com/getredash/redash)** [![GitHub stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers)  
+- **[Redash (`getredash/redash`)](https://github.com/getredash/redash)** [![GitHub_Stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers)  
   BSD-2-Clause lightweight open-source SQL query and visualization platform enabling teams to build parameterized dashboards and threshold alerts across 40+ data sources.
 
-- **[DataEase (`dataease/dataease`)](https://github.com/dataease/dataease)** [![GitHub stars](https://img.shields.io/github/stars/dataease/dataease?style=social&color=white)](https://github.com/dataease/dataease/stargazers)  
+- **[DataEase (`dataease/dataease`)](https://github.com/dataease/dataease)** [![GitHub_Stars](https://img.shields.io/github/stars/dataease/dataease?style=social&color=white)](https://github.com/dataease/dataease/stargazers)  
   GPL-3.0 open-source drag-and-drop BI and data visualization tool featuring rich dashboard templates, big-screen KPI layouts, and multi-source database connectors.
 
-- **[Plotly & Dash (`plotly/dash`)](https://github.com/plotly/dash)** [![GitHub stars](https://img.shields.io/github/stars/plotly/dash?style=social&color=white)](https://github.com/plotly/dash/stargazers)  
+- **[Plotly & Dash (`plotly/dash`)](https://github.com/plotly/dash)** [![GitHub_Stars](https://img.shields.io/github/stars/plotly/dash?style=social&color=white)](https://github.com/plotly/dash/stargazers)  
   MIT-licensed Python/R/Julia framework for building analytical web applications and interactive BI dashboards without writing JavaScript.
 
-- **[Marimo (`marimo-team/marimo`)](https://github.com/marimo-team/marimo)** [![GitHub stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
+- **[Marimo (`marimo-team/marimo`)](https://github.com/marimo-team/marimo)** [![GitHub_Stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
   Apache-2.0 reactive Python notebook and interactive web app builder combining SQL cells, DuckDB, and live UI filters.
 
-- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub_Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
   Apache-2.0 universal open-source semantic layer and headless BI API providing centralized metric definitions, pre-aggregation caching, and row-level security for dashboards.
 
-- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub_Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
   MIT-licensed BI-as-code framework turning SQL queries and Markdown into fast, interactive, version-controlled data apps and dashboards powered by DuckDB WASM.
 
-- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
+- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub_Stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
   MIT-licensed open-source Looker alternative built natively on dbt transforming dbt models and metrics into governed, self-service interactive dashboards.
 
-- **[Vizro (`mckinsey/vizro`)](https://github.com/mckinsey/vizro)** [![GitHub stars](https://img.shields.io/github/stars/mckinsey/vizro?style=social&color=white)](https://github.com/mckinsey/vizro/stargazers)  
+- **[Vizro (`mckinsey/vizro`)](https://github.com/mckinsey/vizro)** [![GitHub_Stars](https://img.shields.io/github/stars/mckinsey/vizro?style=social&color=white)](https://github.com/mckinsey/vizro/stargazers)  
   Apache-2.0 low-code Python toolkit built by McKinsey on Plotly and Dash for creating modular, responsive, multi-page interactive BI dashboards with minimal code.
 
-- **[Observable Framework (`observablehq/framework`)](https://github.com/observablehq/framework)** [![GitHub stars](https://img.shields.io/github/stars/observablehq/framework?style=social&color=white)](https://github.com/observablehq/framework/stargazers)  
+- **[Observable Framework (`observablehq/framework`)](https://github.com/observablehq/framework)** [![GitHub_Stars](https://img.shields.io/github/stars/observablehq/framework?style=social&color=white)](https://github.com/observablehq/framework/stargazers)  
   ISC-licensed open-source static-site generator for building fast, reactive, code-driven interactive dashboards and data apps using SQL, Python, R, and JavaScript.
 
-- **[Rill (`rilldata/rill`)](https://github.com/rilldata/rill)** [![GitHub stars](https://img.shields.io/github/stars/rilldata/rill?style=social&color=white)](https://github.com/rilldata/rill/stargazers)  
+- **[Rill (`rilldata/rill`)](https://github.com/rilldata/rill)** [![GitHub_Stars](https://img.shields.io/github/stars/rilldata/rill?style=social&color=white)](https://github.com/rilldata/rill/stargazers)  
   Apache-2.0 operational BI and conversational analytics dashboard engine built on DuckDB and ClickHouse for sub-second slice-and-dice dimensional exploration.
 
-- **[Frappe Insights (`frappe/insights`)](https://github.com/frappe/insights)** [![GitHub stars](https://img.shields.io/github/stars/frappe/insights?style=social&color=white)](https://github.com/frappe/insights/stargazers)  
+- **[Frappe Insights (`frappe/insights`)](https://github.com/frappe/insights)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/insights?style=social&color=white)](https://github.com/frappe/insights/stargazers)  
   AGPL-3.0 100% open-source business intelligence and visual query builder offering interactive dashboards, custom expressions, and seamless ERPNext/SQL integration.
 
 
